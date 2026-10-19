@@ -12,6 +12,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 SRC = "contracts/milestone-escrow/src/**/*.rs"
 SNAPSHOTS = "contracts/milestone-escrow/test_snapshots/**/*.json"
 
